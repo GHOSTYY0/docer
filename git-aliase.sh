@@ -1,3 +1,3 @@
-git add.
-git comit -m "Discription udate"
+git add .
+git commit -m "Discription udate"
 git push
